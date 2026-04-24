@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Austin Bettis Services</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+    }
+    nav {
+      text-align: center;
+      padding: 10px;
+      background: #1e293b;
+    }
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 40px;
+    }
+    .services {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 20px;
+    }
+    .card {
+      background: #1e293b;
+      margin: 15px;
+      padding: 20px;
+      width: 250px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .card h3 {
+      color: #38bdf8;
+    }
+    .contact {
+      text-align: center;
+      padding: 40px;
+      background: #020617;
+    }
+    .payment {
+      background: #1e293b;
+      margin: 20px auto;
+      padding: 20px;
+      width: 300px;
+      border-radius: 10px;
+    }
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 12px 25px;
+      color: black;
+      font-weight: bold;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    .phone-box {
+      margin-top: 20px;
+      font-size: 18px;
+      display: none;
+    }
+    .phone-box a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<header>Austin Bettis Services</header>
+
+<nav>
+  <a href="#">Home</a>
+  <a href="#">Services</a>
+  <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>I Make Things Easy</h1>
+  <p>Logos, Editing, Tech Help, Car Work & More</p>
+
+  <button onclick="showNumber()">Get Started</button>
+
+  <div class="phone-box" id="phoneBox">
+    📱 Text Me: 
+    <a href="sms:4237625327">423-762-5327</a>
+  </div>
+
+</section>
+
+<section class="services">
+
+  <div class="card">
+    <h3>Logo Design</h3>
+    <p>Custom logos for brands, gaming, and businesses.</p>
+  </div>
+
+  <div class="card">
+    <h3>Photo/Video Editing</h3>
+    <p>Social media edits, effects, and clean visuals.</p>
+  </div>
+
+  <div class="card">
+    <h3>Tech Help</h3>
+    <p>Phones, computers, setup and troubleshooting.</p>
+  </div>
+
+  <div class="card">
+    <h3>Car Work</h3>
+    <p>Basic installs, mods, detailing, and help.</p>
+  </div>
+
+</section>
+
+<section class="contact">
+  <h2>Contact Me</h2>
+  <p>Text me anytime to get started.</p>
+
+  <div class="payment">
+    <h3>💰 Pay Here</h3>
+    <p>Cash App: <strong>$Iluvchloe1922</strong></p>
+    <button onclick="navigator.clipboard.writeText('$Iluvchloe1922'); alert('Cash App copied!')">
+      Copy Cash App
+    </button>
+  </div>
+
+</section>
+
+<script>
+  function showNumber() {
+    document.getElementById("phoneBox").style.display = "block";
+  }
+</script>
+
+</body>
+</html>
